@@ -1,0 +1,8 @@
+Self-test source page for the kit (not a real document).
+
+The page is one HTML file. Headless Chrome lays the page out. The extract script dumps every painted box,
+every text line and every connection. The router finds a path for each connection around the boxes.
+The compiler writes one box per background and one arrow chain per connection into the chart file.
+The lint reads the same data and reports layout problems. The source check reads the chart file and the
+sources folder. "A chart with 0 errors can still be false" is the sentence the test quotes.
+The test page has 6 steps and 2 checks.

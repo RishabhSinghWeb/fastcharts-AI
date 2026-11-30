@@ -1,0 +1,26 @@
+# kit self-test
+
+## Nodes (6 elements with an id)
+
+[A1] A1 The page | The page is one HTML file. works
+[A2] A2 Layout | Headless Chrome lays the page out.
+[A3] A3 Extract | The extract script dumps every painted box, every text line and every connection.
+[A4] A4 Route and compile | The router finds a path for each connection around the boxes. The compiler writes one arrow chain per connection.
+[B1] B1 Lint | Reads the same data and reports layout problems.
+[B2] B2 Source check | Reads the chart file and the sources folder. "A chart with 0 errors can still be false."
+
+## Edges (5), each to be read as a sentence
+
+A1 --[is laid out by]--> A2      (A1 The page | The page is one HTML file. works  ->  A2 Layout | Headless Chrome lays the page out.)
+A2 --[goes to]--> A3      (A2 Layout | Headless Chrome lays the page out.  ->  A3 Extract | The extract script dumps every painted box, every text li)
+A3 --[feeds]--> A4      (A3 Extract | The extract script dumps every painted box, every text li  ->  A4 Route and compile | The router finds a path for each connection aro)
+A4 --[is checked by]--> B2      (A4 Route and compile | The router finds a path for each connection aro  ->  B2 Source check | Reads the chart file and the sources folder. "A char)
+B1 --[reads]--> A3      (B1 Lint | Reads the same data and reports layout problems.  ->  A3 Extract | The extract script dumps every painted box, every text li)
+
+## Text outside any id (titles, legends, notes), top to bottom
+
+Kit self-test
+Four steps and two checks: every feature the kit must keep working.
+How to read. Black arrow = then. Blue dotted arrow = reads. Thick blue border = the line to remember. works = a state chip.
+A note attached under a card closes that side.
+Walk. A1 → A2 → A3 → A4 → B2, then read B1.

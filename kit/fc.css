@@ -1,0 +1,32 @@
+/* fc.css - the base every HTML chart links first. It only sets what the compiler (kit/fc.py) needs to be exact;
+   the look of a chart (palette, type scale, components) is designed per chart, in the chart's own <style>.
+
+   What survives the trip to fastchart: background-color, border (colour + width), border-radius, color, font-size,
+   bold (font-weight >= 600), italic, monospace, text-align, line-height, opacity, <img>, <fc-arrow>.
+   What does not: gradients, shadows, ::before/::after content, transforms other than translate, letter-spacing,
+   underline, clipping (overflow:hidden), inline <svg>. `fc.py build` warns about each of these. */
+
+@font-face { font-family: "Inter"; font-weight: 400; src: url("../../fastcharts/assets/fonts/Inter-Regular.ttf"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("../../fastcharts/assets/fonts/Inter-Bold.ttf"); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: #ffffff; }
+body {
+    margin: 0;
+    width: max-content;                 /* the page is as wide as the chart: give the chart root an explicit width in px */
+    font-family: "DejaVu Sans", sans-serif;   /* fastchart's default canvas font; class "inter" on <body> switches both sides */
+    font-size: 16px;
+    line-height: 1.4;
+    color: #111827;
+    font-variant-ligatures: none;       /* fastchart draws no ligatures: keep widths identical */
+    -webkit-font-smoothing: antialiased;
+}
+body.inter { font-family: "Inter", "DejaVu Sans", sans-serif; }
+h1, h2, h3, h4, h5, p, ul, ol, li, figure, blockquote, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }            /* markers are pseudo-elements and would be lost: make bullets real elements */
+b, strong, h1, h2, h3, h4, h5, th { font-weight: 700; }   /* fastchart has two weights: regular and bold */
+i, em { font-style: italic; }
+code, kbd, .mono { font-family: "DejaVu Sans Mono", monospace; }
+img { display: block; }
+fc-arrow { display: none; color: #475569; --fc-width: 2; }
+.fc-label { font-size: 13px; line-height: 1.2; font-weight: 700; color: #475569; }

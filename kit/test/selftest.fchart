@@ -1,0 +1,57 @@
+fastchart 1
+# built by kit/fc.py from selftest.html. Edit the HTML and rebuild: hand edits here are lost.
+box id=1 x=0 y=0 w=2600 h=1054.36 fill=#f8fafc bw=0 lock=1
+box id=2 x=80 y=59.3 w=2440 h=92.4 fill=#00000000 color=#111827 size=66 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.4 text="Kit self-test"
+box id=3 x=80 y=159.59 w=2440 h=33.6 fill=#00000000 color=#475569 size=24 align=left valign=top bw=0 pad=0 wrap=0 lh=1.4 text="Four steps and two checks: every feature the kit must keep working."
+box id=4 x=80 y=223.98 w=1500 h=60 fill=#ffffff radius=10 bw=2 border=#cbd5e1 lock=1
+box id=5 x=1160.8 y=243.98 w=73.2 h=22 fill=#dcfce7 radius=8 bw=0
+box id=6 x=100 y=241.98 w=1055.44 h=24 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[b]How to read.[/b] Black arrow = then. Blue dotted arrow = reads. Thick blue border = the line to remember."
+box id=7 x=1168.8 y=244.98 w=58.2 h=20 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#166534][b]works[/b][/color][/size]"
+box id=8 x=1240.34 y=241.98 w=148.05 h=24 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="= a state chip."
+box id=9 x=50 y=309.98 w=2520 h=288.19 fill=#eef2ff radius=14 bw=0
+box id=10 x=80 y=333.98 w=420 h=97.81 fill=#ffffff radius=12 bw=2 border=#94a3b8 lock=1
+box id=11 x=98 y=349.66 w=384 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[color=#1d4ed8]A1[/color] The page"
+box id=12 x=368.97 y=391.61 w=73.2 h=22 fill=#dcfce7 radius=8 bw=0
+box id=13 x=98 y=389.61 w=265.61 h=24 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="The page is one HTML file."
+box id=14 x=376.97 y=392.61 w=58.2 h=20 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 text="[size=17][color=#166534][b]works[/b][/color][/size]"
+box id=15 x=760 y=333.98 w=420 h=97.81 fill=#ffffff radius=12 bw=2 border=#94a3b8 group=1
+box id=16 x=778 y=349.66 w=384 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=1 text="[color=#1d4ed8]A2[/color] Layout"
+box id=17 x=778 y=388.01 w=384 h=27.2 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=1 text="Headless Chrome lays the page out."
+box id=18 x=760 y=429.8 w=420 h=67.59 fill=#fef3c7 radius=8 bw=2 border=#b45309 group=2
+box id=19 x=778 y=438.9 w=384 h=47.6 fill=#00000000 color=#111827 size=17 align=left valign=top bw=0 pad=0 wrap=0 lh=1.4 group=2 text="A note attached under a card closes that\nside."
+box id=20 x=1440 y=333.98 w=420 h=240.19 fill=#ffffff radius=12 bw=2 border=#94a3b8 lock=1
+box id=21 x=1458 y=349.66 w=384 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="[color=#1d4ed8]A3[/color] Extract"
+box id=22 x=1458 y=388.01 w=384 h=81.6 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 text="The extract script dumps every\npainted box, every text line and every\nconnection."
+box id=23 x=1458 y=478.17 w=120 h=80 fill=#00000000 bw=0 img="dot.png" fit=stretch
+box id=24 x=2120 y=333.98 w=420 h=185.38 fill=#ffffff radius=12 bw=5 border=#1d4ed8 group=3
+box id=25 x=2141 y=352.66 w=378 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=3 text="[color=#1d4ed8]A4[/color] Route and compile"
+box id=26 x=2141 y=391.01 w=378 h=108.8 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=3 text="The router finds a path for each\nconnection around the boxes. The\ncompiler writes one arrow chain per\nconnection."
+box id=27 x=760 y=764.17 w=420 h=125 fill=#ffffff radius=12 bw=2 border=#94a3b8 group=4
+box id=28 x=778 y=779.85 w=384 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=4 text="[color=#1d4ed8]B1[/color] Lint"
+box id=29 x=778 y=818.2 w=384 h=54.4 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=4 text="Reads the same data and reports\nlayout problems."
+box id=30 x=2120 y=764.17 w=420 h=152.19 fill=#ffffff radius=12 bw=2 border=#94a3b8 group=5
+box id=31 x=2138 y=779.85 w=384 h=32.64 fill=#00000000 color=#111827 size=24 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=5 text="[color=#1d4ed8]B2[/color] Source check"
+box id=32 x=2138 y=818.2 w=384 h=81.6 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.36 group=5 text="Reads the chart file and the sources\nfolder. \"A chart with 0 errors can still\nbe false.\""
+box id=33 x=80 y=966.36 w=2440 h=28 fill=#00000000 color=#111827 size=20 align=left valign=top bw=0 pad=0 wrap=0 lh=1.4 text="[b]Walk.[/b] A1 → A2 → A3 → A4 → B2, then read B1."
+box id=34 x=567.92 y=356.3 w=124.16 h=20.4 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 text="is laid out by"
+box id=35 x=1209.38 y=356.3 w=71.23 h=20.4 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 text="goes to"
+box id=36 x=1898.62 y=427.49 w=52.75 h=20.4 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 text="feeds"
+box id=37 x=2192.62 y=631.37 w=129.38 h=20.4 fill=#00000000 color=#475569 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 text="is checked by"
+box id=38 x=1218.15 y=800.58 w=53.69 h=20.4 fill=#00000000 color=#1d4ed8 size=17 bold=1 align=left valign=top bw=0 pad=0 wrap=0 lh=1.2 text="reads"
+arrow p0=500,382.89 c0=586.67,382.89 c1=673.33,382.89 p1=760,382.89 color=#0f172a width=4 heads=end
+arrow p0=1180,382.89 c0=1219.33,382.89 c1=1258.67,382.89 p1=1298,382.89 color=#0f172a width=4 heads=none group=7
+arrow p0=1298,382.89 c0=1304.63,382.89 c1=1310,388.26 p1=1310,394.89 color=#0f172a width=4 heads=none group=7
+arrow p0=1310,394.89 c0=1310,407.55 c1=1310,420.22 p1=1310,432.88 color=#0f172a width=4 heads=none group=7
+arrow p0=1310,432.88 c0=1310,439.51 c1=1315.37,444.88 p1=1322,444.88 color=#0f172a width=4 heads=none group=7
+arrow p0=1322,444.88 c0=1361.33,444.88 c1=1400.67,444.88 p1=1440,444.88 color=#0f172a width=4 heads=end group=7
+arrow p0=1860,454.08 c0=1899.33,454.08 c1=1938.67,454.08 p1=1978,454.08 color=#0f172a width=4 heads=none group=8
+arrow p0=1978,454.08 c0=1984.63,454.08 c1=1990,448.71 p1=1990,442.08 color=#0f172a width=4 heads=none group=8
+arrow p0=1990,442.08 c0=1990,440.94 c1=1990,439.81 p1=1990,438.67 color=#0f172a width=4 heads=none group=8
+arrow p0=1990,438.67 c0=1990,432.04 c1=1995.37,426.67 p1=2002,426.67 color=#0f172a width=4 heads=none group=8
+arrow p0=2002,426.67 c0=2041.33,426.67 c1=2080.67,426.67 p1=2120,426.67 color=#0f172a width=4 heads=end group=8
+arrow p0=2330,519.36 c0=2330,600.96 c1=2330,682.57 p1=2330,764.17 color=#0f172a width=4 heads=end
+arrow p0=1180,826.67 c0=1220.33,826.67 c1=1260.67,826.67 p1=1301,826.67 color=#1d4ed8 width=3 heads=none dash=2 group=10
+arrow p0=1301,826.67 c0=1305.97,826.67 c1=1310,822.64 p1=1310,817.67 color=#1d4ed8 width=3 heads=none dash=2 group=10
+arrow p0=1310,817.67 c0=1310,702.54 c1=1310,587.41 p1=1310,472.28 color=#1d4ed8 width=3 heads=none dash=2 group=10
+arrow p0=1310,472.28 c0=1310,467.31 c1=1314.03,463.28 p1=1319,463.28 color=#1d4ed8 width=3 heads=none dash=2 group=10
+arrow p0=1319,463.28 c0=1359.33,463.28 c1=1399.67,463.28 p1=1440,463.28 color=#1d4ed8 width=3 heads=end dash=2 group=10

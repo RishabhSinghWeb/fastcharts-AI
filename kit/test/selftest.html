@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><title>kit self-test</title>
+<link rel="stylesheet" href="../fc.css">
+<style>
+.page{width:2600px;padding:60px 80px;background:#f8fafc}
+h1{font-size:66px;margin:0 0 8px}
+.sub{font-size:24px;color:#475569;margin:0 0 30px}
+.legend{background:#fff;border:2px solid #cbd5e1;border-radius:10px;padding:14px 18px;font-size:20px;margin:0 0 50px;width:1500px}
+.grid{display:grid;grid-template-columns:420px 260px 420px 260px 420px 260px 420px;grid-template-rows:auto 190px auto;align-items:start}
+.lane{grid-column:1 / 8;grid-row:1;align-self:stretch;background:#eef2ff;border-radius:14px;margin:-24px -30px}
+.card{background:#fff;border:2px solid #94a3b8;border-radius:12px;padding:14px 16px;font-size:20px;line-height:1.36}
+.card h2{font-size:24px;margin:0 0 6px}
+.key{border:5px solid #1d4ed8}
+.note{background:#fef3c7;border:2px solid #b45309;border-radius:8px;padding:8px 16px;font-size:17px;margin-top:-2px}
+.code{font-weight:700;color:#1d4ed8}
+i.chip{font-style:normal;background:#dcfce7;color:#166534;border-radius:8px;padding:1px 8px;font-size:17px;font-weight:700}
+fc-arrow.e-then{color:#0f172a;--fc-width:4}
+fc-arrow.e-reads{color:#1d4ed8;--fc-width:3}
+.fc-label{font-size:17px;max-width:150px}
+.fc-label.e-reads{color:#1d4ed8}
+.walk{font-size:20px;margin:50px 0 0}
+</style></head><body><div class="page">
+<h1>Kit self-test</h1>
+<p class="sub">Four steps and two checks: every feature the kit must keep working.</p>
+<p class="legend" data-fc-legend><b>How to read.</b> Black arrow = then. Blue dotted arrow = reads. Thick blue border = the line to remember. <i class="chip">works</i> = a state chip.</p>
+<div class="grid">
+  <div class="lane" data-fc-container></div>
+  <div class="card" id="A1" style="grid-column:1;grid-row:1"><h2><span class="code">A1</span> The page</h2><p>The page is one HTML file. <i class="chip">works</i></p></div>
+  <div style="grid-column:3;grid-row:1"><div class="card" id="A2"><h2><span class="code">A2</span> Layout</h2><p>Headless Chrome lays the page out.</p></div><div class="note">A note attached under a card closes that side.</div></div>
+  <div class="card" id="A3" style="grid-column:5;grid-row:1"><h2><span class="code">A3</span> Extract</h2><p>The extract script dumps every painted box, every text line and every connection.</p><img src="dot.png" style="width:120px;height:80px;margin-top:8px"></div>
+  <div class="card key" id="A4" style="grid-column:7;grid-row:1"><h2><span class="code">A4</span> Route and compile</h2><p>The router finds a path for each connection around the boxes. The compiler writes one arrow chain per connection.</p></div>
+  <div class="card" id="B1" style="grid-column:3;grid-row:3"><h2><span class="code">B1</span> Lint</h2><p>Reads the same data and reports layout problems.</p></div>
+  <div class="card" id="B2" style="grid-column:7;grid-row:3"><h2><span class="code">B2</span> Source check</h2><p>Reads the chart file and the sources folder. "A chart with 0 errors can still be false."</p></div>
+</div>
+<p class="walk" data-fc-walk><b>Walk.</b> A1 → A2 → A3 → A4 → B2, then read B1.</p>
+<fc-arrow from="A1" to="A2" label="is laid out by" class="e-then"></fc-arrow>
+<fc-arrow from="A2" to="A3" label="goes to" class="e-then"></fc-arrow>
+<fc-arrow from="A3" to="A4" label="feeds" class="e-then"></fc-arrow>
+<fc-arrow from="A4" to="B2" label="is checked by" class="e-then" sides="b-t"></fc-arrow>
+<fc-arrow from="B1" to="A3" label="reads" class="e-reads" dash="2" cross="ok"></fc-arrow>
+</div><script src="../fc.js"></script></body></html>
